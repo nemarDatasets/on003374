@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset of neurons and intracranial EEG from human amygdala during aversive dynamic visual stimulation",
-  "description": "Electrophysiological dataset recorded from the amygdalae of nine epilepsy patients undergoing preoperative invasive monitoring in the mesial temporal lobe. Participants viewed dynamic visual sequences of fearful faces (aversive condition) interleaved with neutral landscapes (neutral condition). The dataset provides intracranial EEG in BIDS format, together with neuronal spike times and waveforms in NIX format, enabling study of amygdalar responses to aversive stimuli from macroscopic field potentials to single-neuron firing.",
-  "methods_description": "Intracranial EEG and microwire neuronal activity were recorded from the amygdala in epilepsy patients during a task with dynamic fearful face videos and neutral landscape videos. BIDS metadata cover task, subjects, sessions and electrodes; spike times and waveforms are provided in NIX files.",
+  "description": "Intracranial EEG recordings from the amygdalae of nine epilepsy patients undergoing preoperative invasive monitoring of the mesial temporal lobe. Subjects viewed dynamic visual sequences of fearful faces (aversive condition) interleaved with neutral landscapes (neutral condition). The dataset supports investigation of amygdalar responses to dynamic aversive stimuli at multiple spatial scales, from macroscopic iEEG to neuronal firing. An extended version with neuronal spike times and waveforms in NIX format is also provided.",
+  "methods_description": "Nine epilepsy patients with implanted mesial temporal lobe electrodes were recorded with iEEG and microwire neuronal activity while viewing 24-s film clips of fearful faces or neutral landscapes. Each run was a continuous recording of about 522 s with 17 clips shown every 31 s. Data are organized in BIDS, with spike times and waveforms in NIX format.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -21,22 +21,25 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "amygdala"
+      "term": "Amygdala",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000679"
     },
     {
-      "term": "epilepsy"
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "single-unit activity"
+      "term": "single-neuron recording"
     },
     {
-      "term": "fear"
+      "term": "Fear",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005239"
     },
     {
-      "term": "emotional faces"
-    },
-    {
-      "term": "multi-unit activity"
+      "term": "aversive visual stimulation"
     }
   ],
   "related_identifiers": [
@@ -92,6 +95,7 @@
     ".edf",
     ".eeg",
     ".gitattributes",
+    ".gz",
     ".h5",
     ".json",
     ".m",
@@ -99,8 +103,7 @@
     ".pdf",
     ".tsv",
     ".vhdr",
-    ".vmrk",
-    ".yml"
+    ".vmrk"
   ],
-  "source_hash": "a34999beac67db1442d0ef05b9d539559c8d283a6dacaad3327382fa1475510c"
+  "source_hash": "a3d7ed432de3a0f6566205f19b1f23f3c530dfe1850973bca338361a31c6b84b"
 }
